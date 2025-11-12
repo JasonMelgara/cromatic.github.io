@@ -1,0 +1,179 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cromatic</title>
+    <link rel="stylesheet" href="../Css/StylePerfil.css">
+    <script src="https://kit.fontawesome.com/df8d072357.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="Container_header">
+            <div class="Container header">
+
+                 <div class="Container_fav">
+        <i class="fa-solid fa-heart"></i>
+        <span class="fav-text"></span>
+      </div>
+                <div class="Container_logo">
+                    <i class="fa-solid fa-paintbrush"></i>
+                    <h1 class="logo"><a href="../Html/Index.html">Cromatic</a></h1>
+                </div>
+
+                <div class="Container_user">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <div class="Content_shopping">
+                        <span class="text">Carrito</span>
+                        <span class="number">(3)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<!-- Navbar -->
+        <div class="Container_navbar">
+            <nav class="Navbar container">
+                <i class="fa-solid fa-bars"></i>
+                <ul class="Menu">
+                    <li><a href="../Html/Index.html">Inicio</a></li>
+                    <li><a href="../Html/Cursos.html">Cursos</a></li>
+                    <li><a href="../Html/Blog.html">Blog</a></li>
+                    <li><a href="../Html/Nosotros.html">Nosotros</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== PERFIL USUARIO ==================== -->
+<main class="perfil-container">
+
+    <!-- Portada -->
+    <div class="portada">
+        <img src="../Img/dibujo 1 galeria.jpg" alt="Portada del usuario" class="img-portada">
+    </div>
+
+    <!-- Sección perfil -->
+    <section class="perfil-info">
+        <div class="foto-perfil">
+            <img src="../Img/foto de perfil.jpeg" alt="Foto de perfil del usuario">
+        </div>
+
+        <div class="datos-perfil">
+            <div class="nombre-y-boton">
+                <h2>@Lady_Vepo</h2>
+                <button class="btn-editar">Editar perfil</button>
+            </div>
+            <span class="verificacion"> Obtén la verificación</span>
+
+            <p class="descripcion">
+                Artista enamorada de la teoría del color y las historias que nacen entre tonos y sombras.
+            </p>
+
+            <div class="bio">
+                <p><strong>Fecha de nacimiento:</strong> 19 de octubre de 2003</p>
+                <p><strong>Se unió en:</strong> julio de 2025</p>
+            </div>
+
+            <div class="seguidores">
+                <span><strong>143</strong> Siguiendo</span>
+                <span><strong>6</strong> Seguidores</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pestañas -->
+    <section class="perfil-tabs">
+        <button class="tab active">Publicaciones</button>
+        <button class="tab">Respuestas</button>
+        <button class="tab">Destacados</button>
+    </section>
+
+    <!-- Timeline de publicaciones -->
+    <section class="timeline">
+        <!-- Tarjeta 1 -->
+        <article class="post-card">
+            <div class="post-header">
+                <img src="../Img/foto de perfil.jpeg" alt="Foto perfil post" class="mini-perfil">
+                <div class="user-info">
+                    <span class="username">@Lady_Vepo</span>
+                    <span class="fecha">• Hace 2 horas</span>
+                </div>
+                <div class="menu-post">
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <ul class="menu-options">
+                        <li>Editar publicación</li>
+                        <li>Eliminar publicación</li>
+                        <li>Mostrar/Ocultar publicación</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="post-body">
+                <h3 class="post-title">Estudio de luces y sombras</h3>
+                <p class="post-text">Una pequeña práctica para mejorar la iluminación en retratos, inspirada en tonos cálidos.</p>
+                <img src="../Img/dibujo galeria 2.jpg" alt="Imagen de publicación" class="post-image">
+            </div>
+
+            <div class="post-actions">
+                <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+                <button><i class="fa-regular fa-thumbs-down"></i> Dislike</button>
+                <button><i class="fa-solid fa-share"></i> Compartir</button>
+            </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="post-card">
+            <div class="post-header">
+                <img src="../Img/foto de perfil.jpeg" alt="Foto perfil post" class="mini-perfil">
+                <div class="user-info">
+                    <span class="username">@Lady_Vepo</span>
+                    <span class="fecha">• Ayer</span>
+                </div>
+                <div class="menu-post">
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <ul class="menu-options">
+                        <li>Editar publicación</li>
+                        <li>Eliminar publicación</li>
+                        <li>Mostrar/Ocultar publicación</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="post-body">
+                <h3 class="post-title">Boceto rápido: personaje original</h3>
+                <p class="post-text">Explorando nuevas formas y expresiones, ¡me encanta cómo quedó este diseño!</p>
+                <img src="../Img/dibujo 3 galeria.jpg" alt="Imagen de publicación" class="post-image">
+            </div>
+
+            <div class="post-actions">
+                <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+                <button><i class="fa-regular fa-thumbs-down"></i> Dislike</button>
+                <button><i class="fa-solid fa-share"></i> Compartir</button>
+            </div>
+        </article>
+    </section>
+
+</main>
+<script>
+    document.querySelectorAll(".menu-post i").forEach(icon => {
+    icon.addEventListener("click", (e) => {
+        const menu = e.target.closest(".menu-post");
+        menu.classList.toggle("active");
+    });
+});
+
+
+document.addEventListener("click", (e) => {
+    document.querySelectorAll(".menu-post").forEach(menu => {
+        if (!menu.contains(e.target)) menu.classList.remove("active");
+    });
+});
+
+</script>
+
+
+
+
+</body>
+</html>
